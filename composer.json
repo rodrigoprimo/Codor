@@ -1,6 +1,7 @@
 {
     "name": "bmitch/codor",
     "description": "Custom PHPCS sniffs to find Code Smells.",
+    "type": "phpcodesniffer-standard",
     "license": "MIT",
     "authors": [
         {
